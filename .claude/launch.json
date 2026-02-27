@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "brady-site",
+      "runtimeExecutable": "/Users/arianawilson/.local/share/fnm/node-versions/v20.20.0/installation/bin/npx",
+      "runtimeArgs": ["next", "dev"],
+      "port": 3000
+    }
+  ]
+}
