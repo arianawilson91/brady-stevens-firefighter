@@ -2,8 +2,8 @@ export const personalInfo = {
   name: "Brady Stevens",
   title: "Certified Firefighter II | EMT | Wildland Firefighter",
   tagline: "Dedicated to protecting lives and serving the community",
-  phone: "(239) 565-8580",
-  email: "bradystevens239@gmail.com",
+  phone: "(239) 994-0494",
+  email: "bradydrew2005@icloud.com",
   location: "Fort Myers, FL",
   summary:
     "Certified Firefighter II and EMT with hands-on training in structural firefighting, wildland fire suppression, emergency medical services, and emergency vehicle operations. Dependable team player with a strong work ethic developed through fast-paced, high-volume service environments. Seeking a full-time firefighter position to serve the community with professionalism and dedication.",
